@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "离线 HSK 词汇与学习练习"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "中文、英语和孟加拉语词汇学习"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HSK Bangla"
+    }
+  ]
+}

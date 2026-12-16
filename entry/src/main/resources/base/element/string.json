@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Offline HSK vocabulary and practice"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Chinese, English and Bangla vocabulary learning"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HSK Bangla"
+    }
+  ]
+}

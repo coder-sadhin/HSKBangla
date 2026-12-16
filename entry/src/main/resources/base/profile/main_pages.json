@@ -1,0 +1,9 @@
+{
+  "src": [
+    "pages/SwiperIndex",
+    "pages/WordListPage",
+    "pages/WordDetailPage",
+    "pages/FlashcardPage",
+    "pages/QuizPage"
+  ]
+}

@@ -1,0 +1,2490 @@
+{
+  "runtimeOS": "HarmonyOS",
+  "sdkInfo": "false:26:26.0.1.130:Release",
+  "fileList": {
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AbilityConstant.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.appManager.d.ts"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/entryability/EntryAbility.ets",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.UIAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Ability.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.EnvironmentCallback.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.ConfigurationConstant.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/entryability/EntryAbility.ets",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Configuration.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.systemConfiguration.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.UIAbility.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Ability.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AbilityConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.rpc.d.ts"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/entryability/EntryAbility.ets",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AbilityLifecycleCallback.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/entryability/EntryAbility.ets",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.UIAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/abilityResult.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.dialogRequest.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.unifiedDataChannel.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/FormEditExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/LiveFormExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/startAbilityParameter.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/embedded_component.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.hilog.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/entryability/EntryAbility.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/entrybackupability/EntryBackupAbility.ets"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/BaseContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.ConfigurationConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/entryability/EntryAbility.ets",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.UIAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AbilityLifecycleCallback.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.StartOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/component/navigation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/folder_stack.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/nav_destination.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/navigation.d.ts"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/entryability/EntryAbility.ets": {
+      "mtimeMs": 1797418411000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AbilityConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.ConfigurationConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.UIAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.hilog.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28040
+      ]
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.appManager.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ProcessInformation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationStateObserver.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStateData.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AppStateData.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ProcessData.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AbilityConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ProcessInformation.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.appManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.resourceManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.rpc.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.mediaquery.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.inspector.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.promptAction.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.observer.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/component/navigation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.componentSnapshot.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.dragController.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.unifiedDataChannel.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityHelper.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.rdb.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimodalInput.pointer.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.preferences.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.util.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneResources.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/embedded_component.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.request.cacheDownload.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/nav_destination.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/navigation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/pattern_lock.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/video.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.web.webview.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.security.cert.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.security.cryptoFramework.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.print.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ProcessInformation.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.appManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.appManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationStateObserver.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AppStateData.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStateData.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ProcessData.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.appManager.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStateData.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.appManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationStateObserver.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AppStateData.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.appManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationStateObserver.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ProcessData.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.appManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationStateObserver.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/Metadata.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ElementName.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ApplicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/AbilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/BundleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/HapModuleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ExtensionAbilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/Skill.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ProcessInformation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ApplicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/AbilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/BundleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/HapModuleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ExtensionAbilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.StartOptions.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/Metadata.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ApplicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/AbilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/HapModuleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ExtensionAbilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ElementName.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.CompletionHandler.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/connectOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStageContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ApplicationInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/Metadata.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/global/resource.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/AbilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/BundleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ExtensionAbilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/AbilityInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ApplicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/Metadata.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/Skill.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/HapModuleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/BundleInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ApplicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/HapModuleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/HapModuleInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/AbilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ExtensionAbilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/Metadata.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/BundleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStageContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ExtensionAbilityInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ApplicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/Metadata.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/Skill.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/HapModuleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/Skill.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/AbilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ExtensionAbilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/global/resource.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ApplicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.resourceManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.drawing.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/units.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Ability.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AbilityConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Configuration.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.UIAbility.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AbilityConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIServiceProxy.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIServiceExtensionConnectCallback.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/AbilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/abilityResult.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.dialogRequest.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/HapModuleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.OpenLinkOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.StartOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Configuration.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/connectOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.UIAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AtomicServiceOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.ConfigurationConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStartCallback.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.UIAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.observer.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/EmbeddableUIAbilityContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.rpc.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.UIAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/connectOptions.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Configuration.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.ConfigurationConstant.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Ability.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.EnvironmentCallback.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStageContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/BaseContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.rdb.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.preferences.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.colorSpaceManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.resourceManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.rpc.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.drawableDescriptor.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.drawing.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.StartOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.componentSnapshot.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.unifiedDataChannel.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/PhotoEditorExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimodalInput.pointer.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.font.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.mediaquery.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.inspector.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.promptAction.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.componentUtils.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.animator.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.observer.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.dialog.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.animator.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.measure.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.componentSnapshot.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.dragController.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimodalInput.pointer.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/BuilderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/ComponentContent.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/NodeController.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/XComponentNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/BuilderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/BuilderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/BuilderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/BuilderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/NodeController.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/RenderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/XComponentNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Content.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/ComponentContent.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/ComponentContent.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/NodeContent.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.observer.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/content_slot.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/node_container.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.colorSpaceManager.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.drawing.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.componentSnapshot.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.resourceManager.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/global/rawFileDescriptor.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/global/resource.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.drawableDescriptor.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/global/rawFileDescriptor.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.resourceManager.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.drawableDescriptor.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.drawing.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.resourceManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/tab_content.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.drawing.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.common2D.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/global/resource.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.colorSpaceManager.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.drawableDescriptor.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/canvas.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.text.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.common2D.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.drawing.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.text.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.font.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.mediaquery.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.inspector.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.promptAction.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/action_sheet.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/alert_dialog.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/custom_dialog_controller.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/CategoryGrid.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/RecentWords.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/PracticeShortcuts.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/PageHeader.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordDetailPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/FlashcardPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/QuizPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/BottomNav.ets"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.componentUtils.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.animator.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.observer.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/component/navigation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.dialog.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.measure.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.componentSnapshot.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.colorSpaceManager.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.dragController.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.unifiedDataChannel.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStageContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/BaseContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/FormExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/FormEditExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/LiveFormExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/EventHub.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/VpnExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/EmbeddableUIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/PhotoEditorExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIServiceProxy.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIServiceExtensionConnectCallback.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/abilityResult.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStartCallback.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/connectOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityHelper.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AgentCard.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AgentHostProxy.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AgentExtensionContext.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/LearningStore.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/WordRepository.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordDetailPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/FlashcardPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/QuizPage.ets"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimodalInput.pointer.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/BuilderNode.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/ComponentContent.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/XComponentNode.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/NodeController.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/RenderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/ComponentContent.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/BuilderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/NodeController.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/XComponentNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/NodeContent.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/canvas.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.drawing.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.common2D.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/global/resource.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/BuilderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/RenderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/NodeController.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/particle.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/units.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/RenderNode.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/XComponentNode.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/BuilderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Content.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/ComponentContent.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/NodeContent.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/ComponentContent.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/BuilderNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Content.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/NodeContent.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Content.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/component/navigation.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.uiMaterial.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.observer.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIServiceProxy.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIServiceExtensionConnectCallback.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/abilityResult.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStartCallback.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/FormEditExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/PhotoEditorExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/EventHub.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ApplicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/BaseContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.resourceManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.contextConstant.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStageContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.print.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.dialogRequest.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.OpenLinkOptions.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.CompletionHandler.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.StartOptions.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.contextConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.bundleManager.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.CompletionHandler.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AtomicServiceOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/connectOptions.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ElementName.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.rpc.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AtomicServiceOptions.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.CompletionHandlerForAtomicService.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.StartOptions.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStartCallback.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/abilityResult.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.CompletionHandlerForAbilityStartCallback.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/EventHub.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ProcessInformation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ChildProcessInformation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.ConfigurationConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.EnvironmentCallback.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AbilityLifecycleCallback.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.ApplicationStateChangeCallback.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.systemConfiguration.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.UIAbility.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.contextConstant.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.StartOptions.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ChildProcessInformation.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.EnvironmentCallback.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AbilityConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Configuration.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AbilityLifecycleCallback.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.UIAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.ApplicationStateChangeCallback.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.systemConfiguration.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.ConfigurationConstant.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.CompletionHandler.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ElementName.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.OpenLinkOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.StartOptions.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.CompletionHandlerForAtomicService.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AtomicServiceOptions.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.CompletionHandlerForAbilityStartCallback.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStartCallback.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.uiMaterial.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/component/navigation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/navigation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/tabs.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.unifiedDataChannel.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.dragController.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.ConfigurationConstant.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.StartOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.OpenLinkOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.AtomicServiceOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/abilityResult.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/connectOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIServiceProxy.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIServiceExtensionConnectCallback.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/FormEditExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AbilityStageContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/HapModuleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Configuration.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ElementName.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/HapModuleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Configuration.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundleManager/ExtensionAbilityInfo.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/FormExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/LiveFormExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/VpnExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/PhotoEditorExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AgentExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.file.BackupExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/FormExtensionContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/FormEditExtensionContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/abilityResult.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/LiveFormExtensionContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/VpnExtensionContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/EmbeddableUIAbilityContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/UIAbilityContext.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/PhotoEditorExtensionContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/abilityResult.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityHelper.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/data/rdb/resultSet.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityOperation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityResult.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.dataAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.rdb.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AgentCard.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.agent.agentConstant.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AgentExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AgentHostProxy.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AgentExtensionContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AgentCard.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/data/rdb/resultSet.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityHelper.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.rdb.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityOperation.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.dataAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.rdb.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityHelper.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityResult.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityHelper.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.dataAbility.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.rdb.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityHelper.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityOperation.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.rdb.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/data/rdb/resultSet.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/BaseContext.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityHelper.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityOperation.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.dataAbility.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/startAbilityParameter.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/abilityResult.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/appVersionInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityHelper.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/connectOptions.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/processInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/dataAbilityOperation.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/ability/startAbilityParameter.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/appVersionInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/context.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/context.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/applicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/processInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/elementName.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/BaseContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/hapModuleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/appVersionInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/abilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/processInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.ability.featureAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/context.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/applicationInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/moduleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/customizeData.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/abilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/bundleInfo.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/elementName.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/context.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/hapModuleInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/abilityInfo.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/bundleInfo.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/abilityInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/applicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/customizeData.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/hapModuleInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/bundleInfo.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/applicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/abilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/bundleInfo.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/app/context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/abilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/moduleInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/applicationInfo.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/customizeData.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/applicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/abilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/bundleInfo.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/abilityInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/applicationInfo.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/bundle/hapModuleInfo.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.bundle.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.agent.agentConstant.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/AgentCard.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.application.BackupExtensionAbility.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.file.BackupExtensionContext.d.ts"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/entrybackupability/EntryBackupAbility.ets"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/entrybackupability/EntryBackupAbility.ets": {
+      "mtimeMs": 1736687028000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.hilog.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.application.BackupExtensionAbility.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.application.BackupExtensionAbility.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.file.BackupExtensionContext.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/ExtensionContext.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.application.BackupExtensionAbility.d.ts"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppRoutes.ets": {
+      "mtimeMs": 1797424304163.7217,
+      "children": [],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/CategoryGrid.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/RecentWords.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/PracticeShortcuts.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordDetailPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/FlashcardPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/QuizPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/BottomNav.ets"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets": {
+      "mtimeMs": 1797418026000,
+      "children": [],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/CategoryGrid.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/ComingSoon.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/LevelTabs.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/LearningProgress.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/RecentWords.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/PracticeShortcuts.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/StateView.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/PageHeader.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/WordRow.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordDetailPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/FlashcardPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/QuizPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/BottomNav.ets"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/CategoryGrid.ets": {
+      "mtimeMs": 1797419740000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppRoutes.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/HskWord.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets"
+      ],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/ComingSoon.ets": {
+      "mtimeMs": 1797418152000,
+      "children": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/LevelTabs.ets": {
+      "mtimeMs": 1797418128000,
+      "children": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/LearningProgress.ets": {
+      "mtimeMs": 1797419712000,
+      "children": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/RecentWords.ets": {
+      "mtimeMs": 1797419724000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppRoutes.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/HskWord.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets"
+      ],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/PracticeShortcuts.ets": {
+      "mtimeMs": 1797419743000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppRoutes.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets"
+      ],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/StateView.ets": {
+      "mtimeMs": 1797418139000,
+      "children": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordDetailPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/FlashcardPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/QuizPage.ets"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/HskWord.ets": {
+      "mtimeMs": 1797417994000,
+      "children": [],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/CategoryGrid.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/RecentWords.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/WordRepository.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/WordRow.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordDetailPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/FlashcardPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/QuizPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/QuizGenerator.ets"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/LearningStore.ets": {
+      "mtimeMs": 1797419658000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.preferences.d.ts"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordDetailPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/FlashcardPage.ets"
+      ],
+      "error": true,
+      "errorCodes": [
+        28040
+      ]
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/WordRepository.ets": {
+      "mtimeMs": 1797419662000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.util.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/HskWord.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordDetailPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/FlashcardPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/QuizPage.ets"
+      ],
+      "error": true,
+      "errorCodes": [
+        28040
+      ]
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets": {
+      "mtimeMs": 1797424067923.3037,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppRoutes.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/BottomNav.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/CategoryGrid.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/ComingSoon.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/LevelTabs.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/LearningProgress.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/RecentWords.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/tabcontent/PracticeShortcuts.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/StateView.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/HskWord.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/LearningStore.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/WordRepository.ets"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.preferences.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/BaseContext.d.ts"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/LearningStore.ets"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.util.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/WordRepository.ets"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/PageHeader.ets": {
+      "mtimeMs": 1797424303184.0989,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordDetailPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/FlashcardPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/QuizPage.ets"
+      ],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/WordRow.ets": {
+      "mtimeMs": 1797423755967.6472,
+      "children": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/HskWord.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordDetailPage.ets"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets": {
+      "mtimeMs": 1797424925075.5515,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppRoutes.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/BottomNav.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/PageHeader.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/StateView.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/WordRow.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/HskWord.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/LearningStore.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/WordRepository.ets"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordDetailPage.ets": {
+      "mtimeMs": 1797423761339.087,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppRoutes.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/PageHeader.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/StateView.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/WordRow.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/HskWord.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/LearningStore.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/WordRepository.ets"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/FlashcardPage.ets": {
+      "mtimeMs": 1797424941553.356,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppRoutes.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/BottomNav.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/PageHeader.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/StateView.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/HskWord.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/LearningStore.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/WordRepository.ets"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/QuizGenerator.ets": {
+      "mtimeMs": 1797419109000,
+      "children": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/HskWord.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/QuizPage.ets"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/QuizPage.ets": {
+      "mtimeMs": 1797424948527.158,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppRoutes.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/BottomNav.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/PageHeader.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/StateView.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/HskWord.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/QuizGenerator.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/viewmodel/WordRepository.ets"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/action_sheet.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.promptAction.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.promptAction.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/alert_dialog.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.promptAction.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/canvas.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.drawing.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/FrameNode.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.uniformTypeDescriptor.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimodalInput.intentionCode.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/ImageModifier.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/SymbolGlyphModifier.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.shape.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.matrix4.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/image.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.uiEffect.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.theme.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/with_theme.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/common.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.dragController.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.dragController.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimodalInput.pointer.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.unifiedDataChannel.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.unifiedDataChannel.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.uniformTypeDescriptor.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.unifiedDataChannel.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.data.unifiedDataChannel.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimodalInput.intentionCode.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/ImageModifier.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/SymbolGlyphModifier.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.shape.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.shape.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.shape.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.shape.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.matrix4.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.uiMaterial.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.observer.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.observer.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.observer.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.UIContext.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.uiEffect.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.uiEffect.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/ComponentContent.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.theme.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.promptAction.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.scene.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/ScenePostProcessSettings.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneTypes.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneTypes.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneResources.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneResources.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneNodes.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/Scene.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/Scene.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneTypes.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/Scene.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/component3d.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/component3d.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.scene.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/ScenePostProcessSettings.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.scene.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneNodes.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneTypes.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.scene.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneResources.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneNodes.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/Scene.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneResources.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneTypes.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.scene.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneNodes.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/Scene.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneNodes.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneResources.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/Scene.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneTypes.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/ScenePostProcessSettings.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.scene.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/Scene.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/Scene.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneResources.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneNodes.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneTypes.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.scene.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/graphics3d/SceneNodes.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/content_slot.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/custom_dialog_controller.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.promptAction.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/embedded_component.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.app.ability.Want.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/folder_stack.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.request.cacheDownload.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/image.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/image.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.drawableDescriptor.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.drawing.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.drawing.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.matrix4.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.request.cacheDownload.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/nav_destination.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/navigation.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.uiMaterial.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.window.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/node_container.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.node.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/particle.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/pattern_lock.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/CommonModifier.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/tabs.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/tabs.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.uiMaterial.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/CommonModifier.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/tab_content.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.drawableDescriptor.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.text.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.drawing.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.common2D.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/text_common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.inputMethod.ExtraConfig.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/text_common.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/text_common.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.text.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.text.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.text.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.text.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.text.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.inputMethod.ExtraConfig.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.text.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.graphics.text.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.intl.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/time_picker.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/time_picker.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.intl.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/with_theme.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.arkui.theme.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/units.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/global/resource.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/arkui/Graphics.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/video.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.web.webview.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.security.cert.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.multimedia.image.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.print.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.web.netErrorList.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/web.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/build-tools/ets-loader/declarations/web.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.web.webview.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.security.cert.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.security.cryptoFramework.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.print.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts",
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/application/Context.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.web.netErrorList.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    },
+    "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.security.cryptoFramework.d.ts": {
+      "mtimeMs": 978278400000,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.base.d.ts"
+      ],
+      "parent": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.security.cert.d.ts"
+      ],
+      "error": false
+    },
+    "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/view/common/BottomNav.ets": {
+      "mtimeMs": 1797424908867.2112,
+      "children": [
+        "/home/aliak/HarmonyOS/command-line-tools/sdk/default/openharmony/ets/api/@ohos.router.d.ts",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppRoutes.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/common/constants/AppTheme.ets"
+      ],
+      "parent": [
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/SwiperIndex.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/WordListPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/FlashcardPage.ets",
+        "/media/aliak/Projects/final_7th/Mobile_Plateform/HSKBangla/entry/src/main/ets/pages/QuizPage.ets"
+      ],
+      "error": true,
+      "errorCodes": [
+        28007,
+        28040
+      ]
+    }
+  }
+}

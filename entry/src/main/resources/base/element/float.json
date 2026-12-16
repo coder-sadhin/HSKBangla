@@ -1,0 +1,16 @@
+{
+  "float": [
+    {
+      "name": "opacity_light",
+      "value": "0.6"
+    },
+    {
+      "name": "opacity_deep",
+      "value": "0.9"
+    },
+    {
+      "name": "page_text_font_size",
+      "value": "50fp"
+    }
+  ]
+}

@@ -1,0 +1,2402 @@
+[
+  {
+    "id": 1,
+    "word": "爱",
+    "pinyin": "ài",
+    "english": "to love; to like",
+    "bangla": "ভালোবাসা; পছন্দ করা",
+    "category": "Mental Verbs & Modal Verbs"
+  },
+  {
+    "id": 2,
+    "word": "八",
+    "pinyin": "bā",
+    "english": "eight",
+    "bangla": "আট",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 3,
+    "word": "爸爸",
+    "pinyin": "bàba",
+    "english": "father; dad",
+    "bangla": "বাবা",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 4,
+    "word": "吧",
+    "pinyin": "ba",
+    "english": "particle for suggestion or request (\"let's...\", \"okay?\")",
+    "bangla": "প্রস্তাব বা অনুরোধসূচক অব্যয় (\"চলো...\", \"ঠিক আছে?\")",
+    "category": "Grammatical Particles & Suffixes"
+  },
+  {
+    "id": 5,
+    "word": "白天",
+    "pinyin": "báitiān",
+    "english": "daytime",
+    "bangla": "দিনের বেলা",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 6,
+    "word": "百",
+    "pinyin": "bǎi",
+    "english": "hundred",
+    "bangla": "একশো",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 7,
+    "word": "半",
+    "pinyin": "bàn",
+    "english": "half",
+    "bangla": "অর্ধেক",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 8,
+    "word": "包子",
+    "pinyin": "bāozi",
+    "english": "steamed stuffed bun",
+    "bangla": "পুর-ভরা ভাপে সেদ্ধ বান (বাওজ়ি)",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 9,
+    "word": "杯子",
+    "pinyin": "bēizi",
+    "english": "cup; glass",
+    "bangla": "কাপ; গ্লাস",
+    "category": "Objects, Technology & Household"
+  },
+  {
+    "id": 10,
+    "word": "本",
+    "pinyin": "běn",
+    "english": "measure word for books",
+    "bangla": "বইয়ের জন্য পরিমাপক শব্দ",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 11,
+    "word": "边",
+    "pinyin": "biān",
+    "english": "side",
+    "bangla": "পাশ",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 12,
+    "word": "病",
+    "pinyin": "bìng",
+    "english": "illness; disease",
+    "bangla": "অসুখ; রোগ",
+    "category": "Health & Physical Condition"
+  },
+  {
+    "id": 13,
+    "word": "不",
+    "pinyin": "bù",
+    "english": "not; no",
+    "bangla": "না",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 14,
+    "word": "不客气",
+    "pinyin": "bú kèqi",
+    "english": "you're welcome; don't mention it",
+    "bangla": "আপনাকে স্বাগত; কিছু না",
+    "category": "Greetings & Politeness"
+  },
+  {
+    "id": 15,
+    "word": "不要",
+    "pinyin": "búyào",
+    "english": "don't; do not want",
+    "bangla": "করবেন না; চাই না",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 16,
+    "word": "菜",
+    "pinyin": "cài",
+    "english": "dish; vegetable",
+    "bangla": "তরকারি; রান্না করা পদ",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 17,
+    "word": "茶",
+    "pinyin": "chá",
+    "english": "tea",
+    "bangla": "চা",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 18,
+    "word": "唱",
+    "pinyin": "chàng",
+    "english": "to sing",
+    "bangla": "গান গাওয়া",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 19,
+    "word": "超市",
+    "pinyin": "chāoshì",
+    "english": "supermarket",
+    "bangla": "সুপারমার্কেট",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 20,
+    "word": "车",
+    "pinyin": "chē",
+    "english": "car; vehicle",
+    "bangla": "গাড়ি; যানবাহন",
+    "category": "Communication & Transportation"
+  },
+  {
+    "id": 21,
+    "word": "吃",
+    "pinyin": "chī",
+    "english": "to eat",
+    "bangla": "খাওয়া",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 22,
+    "word": "出租车",
+    "pinyin": "chūzūchē",
+    "english": "taxi",
+    "bangla": "ট্যাক্সি",
+    "category": "Communication & Transportation"
+  },
+  {
+    "id": 23,
+    "word": "穿",
+    "pinyin": "chuān",
+    "english": "to wear; to put on (clothes)",
+    "bangla": "পরা (পোশাক)",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 24,
+    "word": "打电话",
+    "pinyin": "dǎ diànhuà",
+    "english": "to make a phone call",
+    "bangla": "ফোন করা",
+    "category": "Communication & Transportation"
+  },
+  {
+    "id": 25,
+    "word": "大",
+    "pinyin": "dà",
+    "english": "big; large",
+    "bangla": "বড়",
+    "category": "Adjectives"
+  },
+  {
+    "id": 26,
+    "word": "大家",
+    "pinyin": "dàjiā",
+    "english": "everyone",
+    "bangla": "সবাই",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 27,
+    "word": "大学",
+    "pinyin": "dàxué",
+    "english": "university; college",
+    "bangla": "বিশ্ববিদ্যালয়; কলেজ",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 28,
+    "word": "大学生",
+    "pinyin": "dàxuéshēng",
+    "english": "university student",
+    "bangla": "বিশ্ববিদ্যালয়ের ছাত্র/ছাত্রী",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 29,
+    "word": "到",
+    "pinyin": "dào",
+    "english": "to arrive; to (a place); until",
+    "bangla": "পৌঁছানো; পর্যন্ত",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 30,
+    "word": "的",
+    "pinyin": "de",
+    "english": "possessive/modifier particle (\"'s\", \"of\")",
+    "bangla": "সম্বন্ধসূচক অব্যয় (-র/-এর)",
+    "category": "Grammatical Particles & Suffixes"
+  },
+  {
+    "id": 31,
+    "word": "第",
+    "pinyin": "dì",
+    "english": "prefix for ordinal numbers (first, second...)",
+    "bangla": "ক্রমবাচক উপসর্গ (প্রথম, দ্বিতীয়...)",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 32,
+    "word": "弟弟",
+    "pinyin": "dìdi",
+    "english": "younger brother",
+    "bangla": "ছোট ভাই",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 33,
+    "word": "点",
+    "pinyin": "diǎn",
+    "english": "o'clock; a little; point; dot",
+    "bangla": "টা (সময়); একটু; বিন্দু",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 34,
+    "word": "店",
+    "pinyin": "diàn",
+    "english": "shop; store",
+    "bangla": "দোকান",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 35,
+    "word": "电话",
+    "pinyin": "diànhuà",
+    "english": "telephone; phone call",
+    "bangla": "টেলিফোন; ফোন",
+    "category": "Communication & Transportation"
+  },
+  {
+    "id": 36,
+    "word": "电脑",
+    "pinyin": "diànnǎo",
+    "english": "computer",
+    "bangla": "কম্পিউটার",
+    "category": "Objects, Technology & Household"
+  },
+  {
+    "id": 37,
+    "word": "电视",
+    "pinyin": "diànshì",
+    "english": "television; TV",
+    "bangla": "টেলিভিশন",
+    "category": "Objects, Technology & Household"
+  },
+  {
+    "id": 38,
+    "word": "电影",
+    "pinyin": "diànyǐng",
+    "english": "movie; film",
+    "bangla": "সিনেমা; চলচ্চিত্র",
+    "category": "Objects, Technology & Household"
+  },
+  {
+    "id": 39,
+    "word": "电影院",
+    "pinyin": "diànyǐngyuàn",
+    "english": "cinema; movie theater",
+    "bangla": "সিনেমা হল",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 40,
+    "word": "东西",
+    "pinyin": "dōngxi",
+    "english": "thing; stuff; object",
+    "bangla": "জিনিস; বস্তু",
+    "category": "Objects, Technology & Household"
+  },
+  {
+    "id": 41,
+    "word": "都",
+    "pinyin": "dōu",
+    "english": "all; both",
+    "bangla": "সব; উভয়",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 42,
+    "word": "读",
+    "pinyin": "dú",
+    "english": "to read (aloud); to study",
+    "bangla": "পড়া; পাঠ করা",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 43,
+    "word": "读书",
+    "pinyin": "dúshū",
+    "english": "to read a book; to study; to attend school",
+    "bangla": "বই পড়া; পড়াশোনা করা",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 44,
+    "word": "对",
+    "pinyin": "duì",
+    "english": "correct; right; towards",
+    "bangla": "ঠিক; সঠিক",
+    "category": "Adjectives"
+  },
+  {
+    "id": 45,
+    "word": "对不起",
+    "pinyin": "duìbuqǐ",
+    "english": "sorry; I'm sorry",
+    "bangla": "দুঃখিত; মাফ করবেন",
+    "category": "Greetings & Politeness"
+  },
+  {
+    "id": 46,
+    "word": "多",
+    "pinyin": "duō",
+    "english": "many; much; a lot",
+    "bangla": "অনেক",
+    "category": "Adjectives"
+  },
+  {
+    "id": 47,
+    "word": "多少",
+    "pinyin": "duōshao",
+    "english": "how many; how much",
+    "bangla": "কত; কতগুলো",
+    "category": "Question Words"
+  },
+  {
+    "id": 48,
+    "word": "儿子",
+    "pinyin": "érzi",
+    "english": "son",
+    "bangla": "ছেলে (পুত্র)",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 49,
+    "word": "二",
+    "pinyin": "èr",
+    "english": "two",
+    "bangla": "দুই",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 50,
+    "word": "饭",
+    "pinyin": "fàn",
+    "english": "meal; cooked rice; food",
+    "bangla": "ভাত; খাবার",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 51,
+    "word": "饭店",
+    "pinyin": "fàndiàn",
+    "english": "restaurant; hotel",
+    "bangla": "রেস্তোরাঁ; হোটেল",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 52,
+    "word": "房间",
+    "pinyin": "fángjiān",
+    "english": "room",
+    "bangla": "ঘর; কক্ষ",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 53,
+    "word": "非常",
+    "pinyin": "fēicháng",
+    "english": "very; extremely",
+    "bangla": "খুব; অত্যন্ত",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 54,
+    "word": "飞机",
+    "pinyin": "fēijī",
+    "english": "airplane",
+    "bangla": "বিমান",
+    "category": "Communication & Transportation"
+  },
+  {
+    "id": 55,
+    "word": "分",
+    "pinyin": "fēn",
+    "english": "minute; cent; to divide",
+    "bangla": "মিনিট; পয়সা (সেন্ট); ভাগ করা",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 56,
+    "word": "分钟",
+    "pinyin": "fēnzhōng",
+    "english": "minute (duration)",
+    "bangla": "মিনিট",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 57,
+    "word": "高兴",
+    "pinyin": "gāoxìng",
+    "english": "happy; glad",
+    "bangla": "খুশি; আনন্দিত",
+    "category": "Adjectives"
+  },
+  {
+    "id": 58,
+    "word": "歌",
+    "pinyin": "gē",
+    "english": "song",
+    "bangla": "গান",
+    "category": "Communication & Transportation"
+  },
+  {
+    "id": 59,
+    "word": "哥哥",
+    "pinyin": "gēge",
+    "english": "older brother",
+    "bangla": "বড় ভাই",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 60,
+    "word": "个",
+    "pinyin": "gè",
+    "english": "general measure word",
+    "bangla": "সাধারণ পরিমাপক শব্দ",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 61,
+    "word": "给",
+    "pinyin": "gěi",
+    "english": "to give; for; to",
+    "bangla": "দেওয়া; জন্য",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 62,
+    "word": "公司",
+    "pinyin": "gōngsī",
+    "english": "company; firm",
+    "bangla": "কোম্পানি; প্রতিষ্ঠান",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 63,
+    "word": "工作",
+    "pinyin": "gōngzuò",
+    "english": "to work; job",
+    "bangla": "কাজ করা; চাকরি",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 64,
+    "word": "狗",
+    "pinyin": "gǒu",
+    "english": "dog",
+    "bangla": "কুকুর",
+    "category": "Nature, Weather & Animals"
+  },
+  {
+    "id": 65,
+    "word": "贵",
+    "pinyin": "guì",
+    "english": "expensive",
+    "bangla": "দামি; ব্যয়বহুল",
+    "category": "Adjectives"
+  },
+  {
+    "id": 66,
+    "word": "国",
+    "pinyin": "guó",
+    "english": "country; nation",
+    "bangla": "দেশ",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 67,
+    "word": "还",
+    "pinyin": "hái",
+    "english": "still; also; in addition",
+    "bangla": "এখনও; আরও",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 68,
+    "word": "孩子",
+    "pinyin": "háizi",
+    "english": "child",
+    "bangla": "শিশু; সন্তান",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 69,
+    "word": "汉语",
+    "pinyin": "Hànyǔ",
+    "english": "Chinese language",
+    "bangla": "চীনা ভাষা",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 70,
+    "word": "汉字",
+    "pinyin": "Hànzì",
+    "english": "Chinese character",
+    "bangla": "চীনা অক্ষর",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 71,
+    "word": "好",
+    "pinyin": "hǎo",
+    "english": "good; well",
+    "bangla": "ভালো",
+    "category": "Adjectives"
+  },
+  {
+    "id": 72,
+    "word": "好吃",
+    "pinyin": "hǎochī",
+    "english": "tasty; delicious",
+    "bangla": "সুস্বাদু",
+    "category": "Adjectives"
+  },
+  {
+    "id": 73,
+    "word": "好看",
+    "pinyin": "hǎokàn",
+    "english": "good-looking; nice to watch",
+    "bangla": "দেখতে সুন্দর",
+    "category": "Adjectives"
+  },
+  {
+    "id": 74,
+    "word": "好听",
+    "pinyin": "hǎotīng",
+    "english": "pleasant to hear",
+    "bangla": "শুনতে মধুর",
+    "category": "Adjectives"
+  },
+  {
+    "id": 75,
+    "word": "好玩儿",
+    "pinyin": "hǎowánr",
+    "english": "fun; interesting",
+    "bangla": "মজার; আনন্দদায়ক",
+    "category": "Adjectives"
+  },
+  {
+    "id": 76,
+    "word": "号",
+    "pinyin": "hào",
+    "english": "day of the month; number",
+    "bangla": "তারিখ; নম্বর",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 77,
+    "word": "喝",
+    "pinyin": "hē",
+    "english": "to drink",
+    "bangla": "পান করা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 78,
+    "word": "和",
+    "pinyin": "hé",
+    "english": "and; with",
+    "bangla": "এবং; সাথে",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 79,
+    "word": "很",
+    "pinyin": "hěn",
+    "english": "very; quite",
+    "bangla": "খুব",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 80,
+    "word": "后",
+    "pinyin": "hòu",
+    "english": "after; behind; back",
+    "bangla": "পরে; পেছনে",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 81,
+    "word": "回",
+    "pinyin": "huí",
+    "english": "to return; to go back",
+    "bangla": "ফিরে যাওয়া",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 82,
+    "word": "会",
+    "pinyin": "huì",
+    "english": "can (learned skill); will; to know how to",
+    "bangla": "পারা (শেখা দক্ষতা); হবে",
+    "category": "Mental Verbs & Modal Verbs"
+  },
+  {
+    "id": 83,
+    "word": "火车",
+    "pinyin": "huǒchē",
+    "english": "train",
+    "bangla": "ট্রেন",
+    "category": "Communication & Transportation"
+  },
+  {
+    "id": 84,
+    "word": "鸡蛋",
+    "pinyin": "jīdàn",
+    "english": "(chicken) egg",
+    "bangla": "ডিম",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 85,
+    "word": "几",
+    "pinyin": "jǐ",
+    "english": "how many (small number); several",
+    "bangla": "কয়টি; কত",
+    "category": "Question Words"
+  },
+  {
+    "id": 86,
+    "word": "家",
+    "pinyin": "jiā",
+    "english": "home; family",
+    "bangla": "বাড়ি; পরিবার",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 87,
+    "word": "家人",
+    "pinyin": "jiārén",
+    "english": "family members",
+    "bangla": "পরিবারের সদস্য",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 88,
+    "word": "见",
+    "pinyin": "jiàn",
+    "english": "to see; to meet",
+    "bangla": "দেখা; সাক্ষাৎ করা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 89,
+    "word": "件",
+    "pinyin": "jiàn",
+    "english": "measure word for clothes, matters, items",
+    "bangla": "জামা, বিষয় ইত্যাদির পরিমাপক শব্দ",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 90,
+    "word": "饺子",
+    "pinyin": "jiǎozi",
+    "english": "dumpling; jiaozi",
+    "bangla": "ডাম্পলিং (জিয়াওজ়ি)",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 91,
+    "word": "叫",
+    "pinyin": "jiào",
+    "english": "to call; to be called; to shout",
+    "bangla": "ডাকা; নাম হওয়া",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 92,
+    "word": "姐姐",
+    "pinyin": "jiějie",
+    "english": "older sister",
+    "bangla": "বড় বোন (দিদি)",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 93,
+    "word": "今年",
+    "pinyin": "jīnnián",
+    "english": "this year",
+    "bangla": "এ বছর",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 94,
+    "word": "今天",
+    "pinyin": "jīntiān",
+    "english": "today",
+    "bangla": "আজ",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 95,
+    "word": "九",
+    "pinyin": "jiǔ",
+    "english": "nine",
+    "bangla": "নয়",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 96,
+    "word": "觉得",
+    "pinyin": "juéde",
+    "english": "to think; to feel",
+    "bangla": "মনে করা; অনুভব করা",
+    "category": "Mental Verbs & Modal Verbs"
+  },
+  {
+    "id": 97,
+    "word": "开",
+    "pinyin": "kāi",
+    "english": "to open; to turn on; to start",
+    "bangla": "খোলা; চালু করা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 98,
+    "word": "开车",
+    "pinyin": "kāichē",
+    "english": "to drive a car",
+    "bangla": "গাড়ি চালানো",
+    "category": "Communication & Transportation"
+  },
+  {
+    "id": 99,
+    "word": "看",
+    "pinyin": "kàn",
+    "english": "to look; to watch; to read",
+    "bangla": "দেখা; পড়া",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 100,
+    "word": "看病",
+    "pinyin": "kànbìng",
+    "english": "to see a doctor",
+    "bangla": "ডাক্তার দেখানো",
+    "category": "Health & Physical Condition"
+  },
+  {
+    "id": 101,
+    "word": "看见",
+    "pinyin": "kànjiàn",
+    "english": "to see; to catch sight of",
+    "bangla": "দেখতে পাওয়া",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 102,
+    "word": "可以",
+    "pinyin": "kěyǐ",
+    "english": "can; may; allowed to",
+    "bangla": "পারা; অনুমতি আছে",
+    "category": "Mental Verbs & Modal Verbs"
+  },
+  {
+    "id": 103,
+    "word": "课",
+    "pinyin": "kè",
+    "english": "class; lesson; course",
+    "bangla": "ক্লাস; পাঠ",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 104,
+    "word": "口",
+    "pinyin": "kǒu",
+    "english": "mouth; measure word for family members",
+    "bangla": "মুখ; পরিবারের সদস্যদের পরিমাপক শব্দ",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 105,
+    "word": "块",
+    "pinyin": "kuài",
+    "english": "yuan (spoken); piece; lump",
+    "bangla": "টাকা/ইউয়ান (কথ্য); টুকরো",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 106,
+    "word": "来",
+    "pinyin": "lái",
+    "english": "to come",
+    "bangla": "আসা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 107,
+    "word": "老师",
+    "pinyin": "lǎoshī",
+    "english": "teacher",
+    "bangla": "শিক্ষক",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 108,
+    "word": "了",
+    "pinyin": "le",
+    "english": "particle for completed action or change of state",
+    "bangla": "সম্পন্ন কাজ বা পরিবর্তনসূচক অব্যয়",
+    "category": "Grammatical Particles & Suffixes"
+  },
+  {
+    "id": 109,
+    "word": "冷",
+    "pinyin": "lěng",
+    "english": "cold",
+    "bangla": "ঠান্ডা",
+    "category": "Nature, Weather & Animals"
+  },
+  {
+    "id": 110,
+    "word": "里",
+    "pinyin": "lǐ",
+    "english": "inside; in",
+    "bangla": "ভেতরে",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 111,
+    "word": "两",
+    "pinyin": "liǎng",
+    "english": "two (before a measure word)",
+    "bangla": "দুই (পরিমাপক শব্দের আগে)",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 112,
+    "word": "零",
+    "pinyin": "líng",
+    "english": "zero",
+    "bangla": "শূন্য",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 113,
+    "word": "六",
+    "pinyin": "liù",
+    "english": "six",
+    "bangla": "ছয়",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 114,
+    "word": "妈妈",
+    "pinyin": "māma",
+    "english": "mother; mom",
+    "bangla": "মা",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 115,
+    "word": "吗",
+    "pinyin": "ma",
+    "english": "question particle (yes/no questions)",
+    "bangla": "হ্যাঁ/না প্রশ্নসূচক অব্যয়",
+    "category": "Grammatical Particles & Suffixes"
+  },
+  {
+    "id": 116,
+    "word": "买",
+    "pinyin": "mǎi",
+    "english": "to buy",
+    "bangla": "কেনা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 117,
+    "word": "卖",
+    "pinyin": "mài",
+    "english": "to sell",
+    "bangla": "বিক্রি করা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 118,
+    "word": "忙",
+    "pinyin": "máng",
+    "english": "busy",
+    "bangla": "ব্যস্ত",
+    "category": "Adjectives"
+  },
+  {
+    "id": 119,
+    "word": "猫",
+    "pinyin": "māo",
+    "english": "cat",
+    "bangla": "বিড়াল",
+    "category": "Nature, Weather & Animals"
+  },
+  {
+    "id": 120,
+    "word": "没关系",
+    "pinyin": "méi guānxi",
+    "english": "it doesn't matter; never mind",
+    "bangla": "কোনো সমস্যা নেই",
+    "category": "Greetings & Politeness"
+  },
+  {
+    "id": 121,
+    "word": "没事",
+    "pinyin": "méishì",
+    "english": "it's nothing; no problem; never mind",
+    "bangla": "কিছু না; ঠিক আছে",
+    "category": "Greetings & Politeness"
+  },
+  {
+    "id": 122,
+    "word": "没有",
+    "pinyin": "méiyǒu",
+    "english": "don't have; there isn't; haven't",
+    "bangla": "নেই; করা হয়নি",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 123,
+    "word": "妹妹",
+    "pinyin": "mèimei",
+    "english": "younger sister",
+    "bangla": "ছোট বোন",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 124,
+    "word": "们",
+    "pinyin": "men",
+    "english": "plural marker for people/pronouns",
+    "bangla": "বহুবচন চিহ্ন (মানুষের জন্য)",
+    "category": "Grammatical Particles & Suffixes"
+  },
+  {
+    "id": 125,
+    "word": "米饭",
+    "pinyin": "mǐfàn",
+    "english": "cooked rice",
+    "bangla": "ভাত",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 126,
+    "word": "面包",
+    "pinyin": "miànbāo",
+    "english": "bread",
+    "bangla": "পাউরুটি",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 127,
+    "word": "面条儿",
+    "pinyin": "miàntiáor",
+    "english": "noodles",
+    "bangla": "নুডলস",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 128,
+    "word": "明年",
+    "pinyin": "míngnián",
+    "english": "next year",
+    "bangla": "আগামী বছর",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 129,
+    "word": "明天",
+    "pinyin": "míngtiān",
+    "english": "tomorrow",
+    "bangla": "আগামীকাল",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 130,
+    "word": "名字",
+    "pinyin": "míngzi",
+    "english": "name",
+    "bangla": "নাম",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 131,
+    "word": "哪",
+    "pinyin": "nǎ",
+    "english": "which",
+    "bangla": "কোন",
+    "category": "Question Words"
+  },
+  {
+    "id": 132,
+    "word": "哪个",
+    "pinyin": "nǎge",
+    "english": "which one",
+    "bangla": "কোনটি",
+    "category": "Question Words"
+  },
+  {
+    "id": 133,
+    "word": "哪里",
+    "pinyin": "nǎlǐ",
+    "english": "where",
+    "bangla": "কোথায়",
+    "category": "Question Words"
+  },
+  {
+    "id": 134,
+    "word": "哪儿",
+    "pinyin": "nǎr",
+    "english": "where",
+    "bangla": "কোথায়",
+    "category": "Question Words"
+  },
+  {
+    "id": 135,
+    "word": "哪些",
+    "pinyin": "nǎxiē",
+    "english": "which ones (plural)",
+    "bangla": "কোনগুলো",
+    "category": "Question Words"
+  },
+  {
+    "id": 136,
+    "word": "那",
+    "pinyin": "nà",
+    "english": "that; then",
+    "bangla": "ওটা; ওই; তাহলে",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 137,
+    "word": "那边",
+    "pinyin": "nàbiān",
+    "english": "over there; that side",
+    "bangla": "ওইদিকে",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 138,
+    "word": "那个",
+    "pinyin": "nàge",
+    "english": "that one",
+    "bangla": "ওইটি",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 139,
+    "word": "那里",
+    "pinyin": "nàlǐ",
+    "english": "there",
+    "bangla": "ওখানে",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 140,
+    "word": "那儿",
+    "pinyin": "nàr",
+    "english": "there",
+    "bangla": "ওখানে",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 141,
+    "word": "那些",
+    "pinyin": "nàxiē",
+    "english": "those",
+    "bangla": "ওইগুলো",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 142,
+    "word": "男",
+    "pinyin": "nán",
+    "english": "male; man",
+    "bangla": "পুরুষ",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 143,
+    "word": "男朋友",
+    "pinyin": "nánpéngyou",
+    "english": "boyfriend",
+    "bangla": "ছেলেবন্ধু; প্রেমিক",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 144,
+    "word": "呢",
+    "pinyin": "ne",
+    "english": "particle for \"what about...?\" and ongoing action",
+    "bangla": "\"...আর তুমি/আপনি?\" প্রশ্নসূচক অব্যয়",
+    "category": "Grammatical Particles & Suffixes"
+  },
+  {
+    "id": 145,
+    "word": "能",
+    "pinyin": "néng",
+    "english": "can; to be able to",
+    "bangla": "পারা; সক্ষম হওয়া",
+    "category": "Mental Verbs & Modal Verbs"
+  },
+  {
+    "id": 146,
+    "word": "你",
+    "pinyin": "nǐ",
+    "english": "you (informal)",
+    "bangla": "তুমি",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 147,
+    "word": "你好",
+    "pinyin": "nǐ hǎo",
+    "english": "hello; hi",
+    "bangla": "হ্যালো; নমস্কার",
+    "category": "Greetings & Politeness"
+  },
+  {
+    "id": 148,
+    "word": "你们",
+    "pinyin": "nǐmen",
+    "english": "you (plural)",
+    "bangla": "তোমরা",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 149,
+    "word": "年",
+    "pinyin": "nián",
+    "english": "year",
+    "bangla": "বছর",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 150,
+    "word": "您",
+    "pinyin": "nín",
+    "english": "you (polite)",
+    "bangla": "আপনি",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 151,
+    "word": "牛奶",
+    "pinyin": "niúnǎi",
+    "english": "cow's milk",
+    "bangla": "গরুর দুধ",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 152,
+    "word": "女",
+    "pinyin": "nǚ",
+    "english": "female; woman",
+    "bangla": "নারী; মহিলা",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 153,
+    "word": "女儿",
+    "pinyin": "nǚ'ér",
+    "english": "daughter",
+    "bangla": "মেয়ে (কন্যা)",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 154,
+    "word": "女朋友",
+    "pinyin": "nǚpéngyou",
+    "english": "girlfriend",
+    "bangla": "মেয়েবন্ধু; প্রেমিকা",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 155,
+    "word": "女士",
+    "pinyin": "nǚshì",
+    "english": "lady; madam",
+    "bangla": "ভদ্রমহিলা; মহোদয়া",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 156,
+    "word": "朋友",
+    "pinyin": "péngyou",
+    "english": "friend",
+    "bangla": "বন্ধু",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 157,
+    "word": "便宜",
+    "pinyin": "piányi",
+    "english": "cheap; inexpensive",
+    "bangla": "সস্তা",
+    "category": "Adjectives"
+  },
+  {
+    "id": 158,
+    "word": "漂亮",
+    "pinyin": "piàoliang",
+    "english": "pretty; beautiful",
+    "bangla": "সুন্দর",
+    "category": "Adjectives"
+  },
+  {
+    "id": 159,
+    "word": "苹果",
+    "pinyin": "píngguǒ",
+    "english": "apple",
+    "bangla": "আপেল",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 160,
+    "word": "七",
+    "pinyin": "qī",
+    "english": "seven",
+    "bangla": "সাত",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 161,
+    "word": "起床",
+    "pinyin": "qǐchuáng",
+    "english": "to get up (out of bed)",
+    "bangla": "ঘুম থেকে ওঠা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 162,
+    "word": "千",
+    "pinyin": "qiān",
+    "english": "thousand",
+    "bangla": "হাজার",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 163,
+    "word": "前",
+    "pinyin": "qián",
+    "english": "front; before; ahead",
+    "bangla": "সামনে; আগে",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 164,
+    "word": "钱",
+    "pinyin": "qián",
+    "english": "money",
+    "bangla": "টাকা-পয়সা",
+    "category": "Objects, Technology & Household"
+  },
+  {
+    "id": 165,
+    "word": "请",
+    "pinyin": "qǐng",
+    "english": "please; to invite",
+    "bangla": "অনুগ্রহ করে; আমন্ত্রণ জানানো",
+    "category": "Greetings & Politeness"
+  },
+  {
+    "id": 166,
+    "word": "请问",
+    "pinyin": "qǐngwèn",
+    "english": "excuse me, may I ask...?",
+    "bangla": "মাফ করবেন, একটু জিজ্ঞেস করতে পারি?",
+    "category": "Greetings & Politeness"
+  },
+  {
+    "id": 167,
+    "word": "去",
+    "pinyin": "qù",
+    "english": "to go",
+    "bangla": "যাওয়া",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 168,
+    "word": "去年",
+    "pinyin": "qùnián",
+    "english": "last year",
+    "bangla": "গত বছর",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 169,
+    "word": "热",
+    "pinyin": "rè",
+    "english": "hot",
+    "bangla": "গরম",
+    "category": "Nature, Weather & Animals"
+  },
+  {
+    "id": 170,
+    "word": "人",
+    "pinyin": "rén",
+    "english": "person; people",
+    "bangla": "মানুষ",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 171,
+    "word": "认识",
+    "pinyin": "rènshi",
+    "english": "to know (a person); to recognize",
+    "bangla": "চেনা; পরিচিত হওয়া",
+    "category": "Mental Verbs & Modal Verbs"
+  },
+  {
+    "id": 172,
+    "word": "日",
+    "pinyin": "rì",
+    "english": "day; date; sun",
+    "bangla": "দিন; তারিখ; সূর্য",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 173,
+    "word": "三",
+    "pinyin": "sān",
+    "english": "three",
+    "bangla": "তিন",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 174,
+    "word": "商店",
+    "pinyin": "shāngdiàn",
+    "english": "shop; store",
+    "bangla": "দোকান",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 175,
+    "word": "上",
+    "pinyin": "shàng",
+    "english": "up; on; above; previous",
+    "bangla": "ওপরে; উপর; আগের",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 176,
+    "word": "上班",
+    "pinyin": "shàngbān",
+    "english": "to go to work",
+    "bangla": "কাজে যাওয়া",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 177,
+    "word": "上课",
+    "pinyin": "shàngkè",
+    "english": "to attend class; to teach a class",
+    "bangla": "ক্লাস করা; ক্লাস নেওয়া",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 178,
+    "word": "上午",
+    "pinyin": "shàngwǔ",
+    "english": "morning (before noon)",
+    "bangla": "সকাল (দুপুরের আগে)",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 179,
+    "word": "上学",
+    "pinyin": "shàngxué",
+    "english": "to go to school",
+    "bangla": "স্কুলে যাওয়া",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 180,
+    "word": "少",
+    "pinyin": "shǎo",
+    "english": "few; less",
+    "bangla": "কম; অল্প",
+    "category": "Adjectives"
+  },
+  {
+    "id": 181,
+    "word": "谁",
+    "pinyin": "shéi/shuí",
+    "english": "who",
+    "bangla": "কে",
+    "category": "Question Words"
+  },
+  {
+    "id": 182,
+    "word": "什么",
+    "pinyin": "shénme",
+    "english": "what",
+    "bangla": "কী",
+    "category": "Question Words"
+  },
+  {
+    "id": 183,
+    "word": "生病",
+    "pinyin": "shēngbìng",
+    "english": "to fall ill",
+    "bangla": "অসুস্থ হওয়া",
+    "category": "Health & Physical Condition"
+  },
+  {
+    "id": 184,
+    "word": "十",
+    "pinyin": "shí",
+    "english": "ten",
+    "bangla": "দশ",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 185,
+    "word": "时候",
+    "pinyin": "shíhou",
+    "english": "time; moment; when",
+    "bangla": "সময়; যখন",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 186,
+    "word": "时间",
+    "pinyin": "shíjiān",
+    "english": "time; period",
+    "bangla": "সময়",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 187,
+    "word": "事",
+    "pinyin": "shì",
+    "english": "matter; thing; affair",
+    "bangla": "বিষয়; ব্যাপার",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 188,
+    "word": "是",
+    "pinyin": "shì",
+    "english": "to be (is/am/are); yes",
+    "bangla": "হওয়া (হয়/হলো); হ্যাঁ",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 189,
+    "word": "手机",
+    "pinyin": "shǒujī",
+    "english": "mobile phone",
+    "bangla": "মোবাইল ফোন",
+    "category": "Objects, Technology & Household"
+  },
+  {
+    "id": 190,
+    "word": "书",
+    "pinyin": "shū",
+    "english": "book",
+    "bangla": "বই",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 191,
+    "word": "书店",
+    "pinyin": "shūdiàn",
+    "english": "bookstore",
+    "bangla": "বইয়ের দোকান",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 192,
+    "word": "水",
+    "pinyin": "shuǐ",
+    "english": "water",
+    "bangla": "পানি",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 193,
+    "word": "水果",
+    "pinyin": "shuǐguǒ",
+    "english": "fruit",
+    "bangla": "ফল",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 194,
+    "word": "睡",
+    "pinyin": "shuì",
+    "english": "to sleep",
+    "bangla": "ঘুমানো",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 195,
+    "word": "睡觉",
+    "pinyin": "shuìjiào",
+    "english": "to sleep; to go to bed",
+    "bangla": "ঘুমাতে যাওয়া; ঘুমানো",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 196,
+    "word": "说",
+    "pinyin": "shuō",
+    "english": "to speak; to say",
+    "bangla": "বলা",
+    "category": "Communication & Transportation"
+  },
+  {
+    "id": 197,
+    "word": "说话",
+    "pinyin": "shuōhuà",
+    "english": "to talk; to speak",
+    "bangla": "কথা বলা",
+    "category": "Communication & Transportation"
+  },
+  {
+    "id": 198,
+    "word": "四",
+    "pinyin": "sì",
+    "english": "four",
+    "bangla": "চার",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 199,
+    "word": "岁",
+    "pinyin": "suì",
+    "english": "years old (age)",
+    "bangla": "বছর বয়স",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 200,
+    "word": "他",
+    "pinyin": "tā",
+    "english": "he; him",
+    "bangla": "সে (পুরুষ)",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 201,
+    "word": "它",
+    "pinyin": "tā",
+    "english": "it",
+    "bangla": "এটি; সেটি",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 202,
+    "word": "她",
+    "pinyin": "tā",
+    "english": "she; her",
+    "bangla": "সে (নারী)",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 203,
+    "word": "他们",
+    "pinyin": "tāmen",
+    "english": "they; them",
+    "bangla": "তারা",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 204,
+    "word": "它们",
+    "pinyin": "tāmen",
+    "english": "they (for things/animals)",
+    "bangla": "সেগুলো",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 205,
+    "word": "她们",
+    "pinyin": "tāmen",
+    "english": "they (for females)",
+    "bangla": "তারা (নারীরা)",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 206,
+    "word": "太",
+    "pinyin": "tài",
+    "english": "too; extremely",
+    "bangla": "অতিরিক্ত; খুব",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 207,
+    "word": "天",
+    "pinyin": "tiān",
+    "english": "day; sky",
+    "bangla": "দিন; আকাশ",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 208,
+    "word": "天气",
+    "pinyin": "tiānqì",
+    "english": "weather",
+    "bangla": "আবহাওয়া",
+    "category": "Nature, Weather & Animals"
+  },
+  {
+    "id": 209,
+    "word": "听",
+    "pinyin": "tīng",
+    "english": "to listen",
+    "bangla": "শোনা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 210,
+    "word": "听见",
+    "pinyin": "tīngjiàn",
+    "english": "to hear",
+    "bangla": "শুনতে পাওয়া",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 211,
+    "word": "同学",
+    "pinyin": "tóngxué",
+    "english": "classmate",
+    "bangla": "সহপাঠী",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 212,
+    "word": "外",
+    "pinyin": "wài",
+    "english": "outside; foreign",
+    "bangla": "বাইরে; বিদেশি",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 213,
+    "word": "外边",
+    "pinyin": "wàibian",
+    "english": "outside",
+    "bangla": "বাইরের দিকে",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 214,
+    "word": "玩",
+    "pinyin": "wán",
+    "english": "to play; to have fun",
+    "bangla": "খেলা; মজা করা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 215,
+    "word": "晚",
+    "pinyin": "wǎn",
+    "english": "late; evening",
+    "bangla": "দেরি; সন্ধ্যা",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 216,
+    "word": "晚饭",
+    "pinyin": "wǎnfàn",
+    "english": "dinner; evening meal",
+    "bangla": "রাতের খাবার",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 217,
+    "word": "晚上",
+    "pinyin": "wǎnshang",
+    "english": "evening; night",
+    "bangla": "সন্ধ্যা; রাত",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 218,
+    "word": "喂",
+    "pinyin": "wèi",
+    "english": "hello (on the phone)",
+    "bangla": "হ্যালো (ফোনে)",
+    "category": "Greetings & Politeness"
+  },
+  {
+    "id": 219,
+    "word": "问",
+    "pinyin": "wèn",
+    "english": "to ask",
+    "bangla": "জিজ্ঞেস করা",
+    "category": "Communication & Transportation"
+  },
+  {
+    "id": 220,
+    "word": "问题",
+    "pinyin": "wèntí",
+    "english": "question; problem",
+    "bangla": "প্রশ্ন; সমস্যা",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 221,
+    "word": "我",
+    "pinyin": "wǒ",
+    "english": "I; me",
+    "bangla": "আমি",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 222,
+    "word": "我们",
+    "pinyin": "wǒmen",
+    "english": "we; us",
+    "bangla": "আমরা",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 223,
+    "word": "五",
+    "pinyin": "wǔ",
+    "english": "five",
+    "bangla": "পাঁচ",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 224,
+    "word": "午饭",
+    "pinyin": "wǔfàn",
+    "english": "lunch",
+    "bangla": "দুপুরের খাবার",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 225,
+    "word": "喜欢",
+    "pinyin": "xǐhuan",
+    "english": "to like",
+    "bangla": "পছন্দ করা",
+    "category": "Mental Verbs & Modal Verbs"
+  },
+  {
+    "id": 226,
+    "word": "下",
+    "pinyin": "xià",
+    "english": "down; under; next",
+    "bangla": "নিচে; পরবর্তী",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 227,
+    "word": "下雨",
+    "pinyin": "xià yǔ",
+    "english": "to rain",
+    "bangla": "বৃষ্টি হওয়া",
+    "category": "Nature, Weather & Animals"
+  },
+  {
+    "id": 228,
+    "word": "下班",
+    "pinyin": "xiàbān",
+    "english": "to get off work",
+    "bangla": "কাজ শেষ করে বের হওয়া",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 229,
+    "word": "下课",
+    "pinyin": "xiàkè",
+    "english": "to finish class",
+    "bangla": "ক্লাস শেষ হওয়া",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 230,
+    "word": "下午",
+    "pinyin": "xiàwǔ",
+    "english": "afternoon",
+    "bangla": "বিকাল",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 231,
+    "word": "先生",
+    "pinyin": "xiānsheng",
+    "english": "Mr.; sir; husband",
+    "bangla": "জনাব; মহাশয়; স্বামী",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 232,
+    "word": "现在",
+    "pinyin": "xiànzài",
+    "english": "now",
+    "bangla": "এখন",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 233,
+    "word": "想",
+    "pinyin": "xiǎng",
+    "english": "to want to; to think; to miss",
+    "bangla": "চাওয়া; ভাবা; মনে পড়া",
+    "category": "Mental Verbs & Modal Verbs"
+  },
+  {
+    "id": 234,
+    "word": "小",
+    "pinyin": "xiǎo",
+    "english": "small; little",
+    "bangla": "ছোট",
+    "category": "Adjectives"
+  },
+  {
+    "id": 235,
+    "word": "小朋友",
+    "pinyin": "xiǎopéngyǒu",
+    "english": "child; little friend",
+    "bangla": "খোকা-খুকি; ছোট্ট বন্ধু",
+    "category": "Family, People & Relationships"
+  },
+  {
+    "id": 236,
+    "word": "小时",
+    "pinyin": "xiǎoshí",
+    "english": "hour",
+    "bangla": "ঘণ্টা",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 237,
+    "word": "小学",
+    "pinyin": "xiǎoxué",
+    "english": "primary school",
+    "bangla": "প্রাথমিক বিদ্যালয়",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 238,
+    "word": "小学生",
+    "pinyin": "xiǎoxuéshēng",
+    "english": "primary school student",
+    "bangla": "প্রাথমিক স্কুলের ছাত্র/ছাত্রী",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 239,
+    "word": "些",
+    "pinyin": "xiē",
+    "english": "some; a few (measure word)",
+    "bangla": "কিছু",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 240,
+    "word": "写",
+    "pinyin": "xiě",
+    "english": "to write",
+    "bangla": "লেখা",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 241,
+    "word": "谢谢",
+    "pinyin": "xièxie",
+    "english": "thank you; thanks",
+    "bangla": "ধন্যবাদ",
+    "category": "Greetings & Politeness"
+  },
+  {
+    "id": 242,
+    "word": "新",
+    "pinyin": "xīn",
+    "english": "new",
+    "bangla": "নতুন",
+    "category": "Adjectives"
+  },
+  {
+    "id": 243,
+    "word": "星期",
+    "pinyin": "xīngqī",
+    "english": "week; day of the week",
+    "bangla": "সপ্তাহ; বার",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 244,
+    "word": "星期日",
+    "pinyin": "xīngqīrì",
+    "english": "Sunday",
+    "bangla": "রবিবার",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 245,
+    "word": "星期天",
+    "pinyin": "xīngqītiān",
+    "english": "Sunday",
+    "bangla": "রবিবার",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 246,
+    "word": "休息",
+    "pinyin": "xiūxi",
+    "english": "to rest",
+    "bangla": "বিশ্রাম নেওয়া",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 247,
+    "word": "学",
+    "pinyin": "xué",
+    "english": "to learn; to study",
+    "bangla": "শেখা",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 248,
+    "word": "学生",
+    "pinyin": "xuéshēng",
+    "english": "student",
+    "bangla": "ছাত্র/ছাত্রী",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 249,
+    "word": "学习",
+    "pinyin": "xuéxí",
+    "english": "to study; to learn",
+    "bangla": "পড়াশোনা করা; শেখা",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 250,
+    "word": "学校",
+    "pinyin": "xuéxiào",
+    "english": "school",
+    "bangla": "স্কুল; বিদ্যালয়",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 251,
+    "word": "雪",
+    "pinyin": "xuě",
+    "english": "snow",
+    "bangla": "তুষার",
+    "category": "Nature, Weather & Animals"
+  },
+  {
+    "id": 252,
+    "word": "要",
+    "pinyin": "yào",
+    "english": "to want; to need; will; going to",
+    "bangla": "চাওয়া; দরকার; করতে যাচ্ছে",
+    "category": "Mental Verbs & Modal Verbs"
+  },
+  {
+    "id": 253,
+    "word": "也",
+    "pinyin": "yě",
+    "english": "also; too",
+    "bangla": "-ও; এছাড়াও",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 254,
+    "word": "一",
+    "pinyin": "yī",
+    "english": "one",
+    "bangla": "এক",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 255,
+    "word": "衣服",
+    "pinyin": "yīfu",
+    "english": "clothes",
+    "bangla": "জামাকাপড়",
+    "category": "Objects, Technology & Household"
+  },
+  {
+    "id": 256,
+    "word": "医生",
+    "pinyin": "yīshēng",
+    "english": "doctor",
+    "bangla": "ডাক্তার",
+    "category": "Health & Physical Condition"
+  },
+  {
+    "id": 257,
+    "word": "医院",
+    "pinyin": "yīyuàn",
+    "english": "hospital",
+    "bangla": "হাসপাতাল",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 258,
+    "word": "一半",
+    "pinyin": "yíbàn",
+    "english": "half",
+    "bangla": "অর্ধেক",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 259,
+    "word": "一下",
+    "pinyin": "yíxià",
+    "english": "a bit; once (softens a verb)",
+    "bangla": "একটু; একবার",
+    "category": "Grammatical Particles & Suffixes"
+  },
+  {
+    "id": 260,
+    "word": "椅子",
+    "pinyin": "yǐzi",
+    "english": "chair",
+    "bangla": "চেয়ার",
+    "category": "Objects, Technology & Household"
+  },
+  {
+    "id": 261,
+    "word": "一点儿",
+    "pinyin": "yìdiǎnr",
+    "english": "a little; a bit",
+    "bangla": "একটু",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 262,
+    "word": "一些",
+    "pinyin": "yìxiē",
+    "english": "some; a few",
+    "bangla": "কিছু",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 263,
+    "word": "有",
+    "pinyin": "yǒu",
+    "english": "to have; there is/are",
+    "bangla": "আছে; থাকা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 264,
+    "word": "有的",
+    "pinyin": "yǒude",
+    "english": "some (of them)",
+    "bangla": "কিছু (জন/টি)",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 265,
+    "word": "有点儿",
+    "pinyin": "yǒudiǎnr",
+    "english": "a bit; somewhat (usually negative)",
+    "bangla": "একটু; কিছুটা",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 266,
+    "word": "有些",
+    "pinyin": "yǒuxiē",
+    "english": "some; somewhat",
+    "bangla": "কিছু; কিছুটা",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 267,
+    "word": "雨",
+    "pinyin": "yǔ",
+    "english": "rain",
+    "bangla": "বৃষ্টি",
+    "category": "Nature, Weather & Animals"
+  },
+  {
+    "id": 268,
+    "word": "元",
+    "pinyin": "yuán",
+    "english": "yuan (Chinese currency)",
+    "bangla": "ইউয়ান (চীনা মুদ্রা)",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 269,
+    "word": "月",
+    "pinyin": "yuè",
+    "english": "month; moon",
+    "bangla": "মাস; চাঁদ",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 270,
+    "word": "再",
+    "pinyin": "zài",
+    "english": "again; once more",
+    "bangla": "আবার; পুনরায়",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 271,
+    "word": "在",
+    "pinyin": "zài",
+    "english": "to be at/in; in; (progressive marker)",
+    "bangla": "-এ থাকা; -তে; চলমান কাজের চিহ্ন",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 272,
+    "word": "再见",
+    "pinyin": "zàijiàn",
+    "english": "goodbye; see you",
+    "bangla": "বিদায়; আবার দেখা হবে",
+    "category": "Greetings & Politeness"
+  },
+  {
+    "id": 273,
+    "word": "早",
+    "pinyin": "zǎo",
+    "english": "early; morning",
+    "bangla": "সকাল; আগে",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 274,
+    "word": "早饭",
+    "pinyin": "zǎofàn",
+    "english": "breakfast",
+    "bangla": "সকালের নাস্তা",
+    "category": "Food, Drink & Cooking"
+  },
+  {
+    "id": 275,
+    "word": "早上",
+    "pinyin": "zǎoshang",
+    "english": "early morning",
+    "bangla": "ভোরবেলা; সকাল",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 276,
+    "word": "怎么",
+    "pinyin": "zěnme",
+    "english": "how; why",
+    "bangla": "কীভাবে; কেন",
+    "category": "Question Words"
+  },
+  {
+    "id": 277,
+    "word": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "english": "how about; how is it",
+    "bangla": "কেমন",
+    "category": "Question Words"
+  },
+  {
+    "id": 278,
+    "word": "找",
+    "pinyin": "zhǎo",
+    "english": "to look for; to find",
+    "bangla": "খোঁজা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 279,
+    "word": "这",
+    "pinyin": "zhè",
+    "english": "this",
+    "bangla": "এটা; এই",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 280,
+    "word": "这边",
+    "pinyin": "zhèbiān",
+    "english": "this side; here",
+    "bangla": "এইদিকে",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 281,
+    "word": "这个",
+    "pinyin": "zhège",
+    "english": "this one",
+    "bangla": "এইটি",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 282,
+    "word": "这里",
+    "pinyin": "zhèlǐ",
+    "english": "here",
+    "bangla": "এখানে",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 283,
+    "word": "这儿",
+    "pinyin": "zhèr",
+    "english": "here",
+    "bangla": "এখানে",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 284,
+    "word": "这些",
+    "pinyin": "zhèxiē",
+    "english": "these",
+    "bangla": "এইগুলো",
+    "category": "Pronouns & Demonstratives"
+  },
+  {
+    "id": 285,
+    "word": "真",
+    "pinyin": "zhēn",
+    "english": "really; truly",
+    "bangla": "সত্যিই; সত্যি",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 286,
+    "word": "正在",
+    "pinyin": "zhèngzài",
+    "english": "in the process of (doing)",
+    "bangla": "এখন করছে (চলমান)",
+    "category": "Adverbs & Conjunctions"
+  },
+  {
+    "id": 287,
+    "word": "只",
+    "pinyin": "zhī",
+    "english": "measure word for animals (also: only)",
+    "bangla": "পশুপাখির পরিমাপক শব্দ (আরও: শুধু)",
+    "category": "Numbers & Measure Words / Quantifiers"
+  },
+  {
+    "id": 288,
+    "word": "知道",
+    "pinyin": "zhīdào",
+    "english": "to know (a fact)",
+    "bangla": "জানা",
+    "category": "Mental Verbs & Modal Verbs"
+  },
+  {
+    "id": 289,
+    "word": "中国",
+    "pinyin": "Zhōngguó",
+    "english": "China",
+    "bangla": "চীন",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 290,
+    "word": "中文",
+    "pinyin": "Zhōngwén",
+    "english": "Chinese (language)",
+    "bangla": "চীনা ভাষা",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 291,
+    "word": "中午",
+    "pinyin": "zhōngwǔ",
+    "english": "noon; midday",
+    "bangla": "দুপুর",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 292,
+    "word": "中学",
+    "pinyin": "zhōngxué",
+    "english": "middle/high school",
+    "bangla": "মাধ্যমিক বিদ্যালয়",
+    "category": "Places, Directions & Institutions"
+  },
+  {
+    "id": 293,
+    "word": "中学生",
+    "pinyin": "zhōngxuéshēng",
+    "english": "middle/high school student",
+    "bangla": "মাধ্যমিক স্কুলের ছাত্র/ছাত্রী",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 294,
+    "word": "住",
+    "pinyin": "zhù",
+    "english": "to live; to stay",
+    "bangla": "বাস করা; থাকা",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 295,
+    "word": "桌子",
+    "pinyin": "zhuōzi",
+    "english": "table; desk",
+    "bangla": "টেবিল",
+    "category": "Objects, Technology & Household"
+  },
+  {
+    "id": 296,
+    "word": "字",
+    "pinyin": "zì",
+    "english": "character; word",
+    "bangla": "অক্ষর; লিপি",
+    "category": "Study, Language & Work"
+  },
+  {
+    "id": 297,
+    "word": "昨天",
+    "pinyin": "zuótiān",
+    "english": "yesterday",
+    "bangla": "গতকাল",
+    "category": "Time, Days & Calendar"
+  },
+  {
+    "id": 298,
+    "word": "坐",
+    "pinyin": "zuò",
+    "english": "to sit; to travel by (bus, plane)",
+    "bangla": "বসা; (যানে) চড়া",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 299,
+    "word": "做",
+    "pinyin": "zuò",
+    "english": "to do; to make",
+    "bangla": "করা; বানানো",
+    "category": "Action Verbs"
+  },
+  {
+    "id": 300,
+    "word": "做饭",
+    "pinyin": "zuò fàn",
+    "english": "to cook; to prepare a meal",
+    "bangla": "রান্না করা",
+    "category": "Food, Drink & Cooking"
+  }
+]
